@@ -2,10 +2,19 @@
     color: #215a6c;
     background-color: #c6dbe1;
 }
-.lipids {
+.art-toxic {
+    color: #000000;
+    background-color: #e2ff00;
+}
+.meta-endo {
     color: #473821;
     background-color: #ffd76e;
 }
+.prot-immun {
+    color: #000000;
+    background-color: #00ffc4;
+}
+
 
 .micro {
     color: #d4edbc;
